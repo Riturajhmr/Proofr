@@ -1,0 +1,43 @@
+{
+  "name": "reachforge",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build --webpack",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test:profile": "tsx scripts/test-profile.ts",
+    "test:matching": "tsx scripts/test-matching.ts",
+    "test:email": "tsx scripts/test-email.ts",
+    "test:outreach": "tsx scripts/test-outreach.ts",
+    "seed": "tsx scripts/seed.ts"
+  },
+  "dependencies": {
+    "@next/env": "^16.5.0",
+    "@supabase/supabase-js": "^2.109.0",
+    "@types/nodemailer": "^8.0.2",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "lucide-react": "^0.468.0",
+    "next": "^16.4.0",
+    "nodemailer": "^10.6.4",
+    "pdf-parse": "^2.4.5",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0",
+    "shadcn": "^4.0.0",
+    "tailwind-merge": "^2.6.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "^16.4.0",
+    "tailwindcss": "^4",
+    "tsx": "^4.23.15",
+    "typescript": "^5"
+  }
+}
